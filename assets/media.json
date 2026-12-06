@@ -1,0 +1,149 @@
+{
+  "videos": [
+    {
+      "src": "assets/videos/student-review-1.mp4",
+      "poster": "assets/videos/student-review-1.jpg",
+      "title": "Student review",
+      "duration": "0:28"
+    },
+    {
+      "src": "assets/videos/student-review-2.mp4",
+      "poster": "assets/videos/student-review-2.jpg",
+      "title": "Student review",
+      "duration": "0:25"
+    },
+    {
+      "src": "assets/videos/student-review-3.mp4",
+      "poster": "assets/videos/student-review-3.jpg",
+      "title": "Student review",
+      "duration": "0:46"
+    },
+    {
+      "src": "assets/videos/student-review-4.mp4",
+      "poster": "assets/videos/student-review-4.jpg",
+      "title": "Student review",
+      "duration": "0:36"
+    }
+  ],
+  "albums": [
+    {
+      "id": "2026-11",
+      "title": "Classroom and skill-lab session",
+      "date": "November 2026",
+      "photos": [
+        {
+          "src": "assets/gallery/2026-11/ansta-8852.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8852-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Group photo of ANSTA students and faculty in a classroom"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8782.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8782-thumb.jpg",
+          "w": 1067,
+          "h": 1600,
+          "alt": "Faculty member teaching a class beside the ANSTA banner"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8804.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8804-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Faculty demonstrating patient care on a manikin to a group of students"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8806.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8806-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Faculty demonstrating limb positioning on a manikin while students watch"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8809.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8809-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Students gathered around a manikin bed during a hands-on demonstration"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8817.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8817-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Faculty preparing a sterile instrument tray during a demonstration"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8819.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8819-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Faculty demonstrating a procedure on a manikin with a sterile tray"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8787.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8787-thumb.jpg",
+          "w": 1067,
+          "h": 1600,
+          "alt": "Faculty member speaking to students in the classroom"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8792.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8792-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Students listening during a classroom session"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8799.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8799-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Faculty presenting a lecture slide to the class"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8811.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8811-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Students practising a procedure in the skill lab"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8803.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8803-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Classroom lecture with a projected slide"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8829.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8829-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Students standing beside the ANSTA banner"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8839.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8839-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Group of students beside the ANSTA banner"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8846.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8846-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Students in uniform beside the ANSTA banner"
+        },
+        {
+          "src": "assets/gallery/2026-11/ansta-8769.jpg",
+          "thumb": "assets/gallery/2026-11/ansta-8769-thumb.jpg",
+          "w": 1600,
+          "h": 1067,
+          "alt": "Lecture in progress in an ANSTA classroom"
+        }
+      ]
+    }
+  ]
+}

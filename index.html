@@ -251,6 +251,7 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
 @media(max-width:920px){.navbar{flex-wrap:wrap!important;row-gap:10px!important}[style*="repeat(5,1fr)"]{grid-template-columns:repeat(3,1fr)!important}[style*="repeat(4,1fr)"]{grid-template-columns:repeat(2,1fr)!important}[style*="repeat(3,1fr)"]{grid-template-columns:repeat(2,1fr)!important}}
 @media(max-width:680px){[style*="repeat(5,1fr)"]{grid-template-columns:repeat(2,1fr)!important}[style*="repeat(3,1fr)"]{grid-template-columns:1fr!important}[style*="repeat(2,1fr)"]{grid-template-columns:1fr!important}[style*="1fr 1fr"]{grid-template-columns:1fr!important}[style*="minmax(0,"]{grid-template-columns:1fr!important}[style*="1.6fr 1fr 1.2fr"]{grid-template-columns:1fr!important}[style*="border-right:2px solid var(--color-divider)"]{border-right:none!important}}
 </style>
+<link rel="stylesheet" href="media.css?v=1">
 </head>
 <body>
 <div style="position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--gold));width:var(--scrollp,0%);z-index:60;transition:width .1s linear"></div>
@@ -261,6 +262,7 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
     <a href="./" aria-current="page" style="color:var(--color-accent);text-decoration:none">Home</a>
     <a href="about" style="color:var(--navy);text-decoration:none">About</a>
     <a href="courses" style="color:var(--navy);text-decoration:none">Courses</a>
+    <a href="gallery" style="color:var(--navy);text-decoration:none">Gallery</a>
     <a href="contact" style="color:var(--navy);text-decoration:none">Contact</a>
   </span>
   <a class="btn btn-primary lift shine" href="contact#apply" style="text-decoration:none">Apply Now</a>
@@ -434,6 +436,19 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
 </section>
 -->
 
+<!-- ===== STUDENT VIDEO REVIEWS (from assets/media.json) ===== -->
+<section style="max-width:var(--wrap);margin:0 auto;padding:84px clamp(20px,5vw,64px) 0">
+  <div class="mx-head" data-reveal>
+    <div>
+      <span class="mx-eyebrow">Student voices</span>
+      <h2 class="mx-title">Hear it from our students.</h2>
+      <p class="mx-sub">ANSTA trainees talk about their classes, skill-lab practice and what they learned.</p>
+    </div>
+    <a class="mx-link" href="gallery#videos">All videos →</a>
+  </div>
+  <div class="mx-videos" data-media="videos" data-limit="4" data-reveal></div>
+</section>
+
 <!-- ===== FACILITIES SLIDESHOW (cinematic, auto-playing, swipe + thumbnails) ===== -->
 <section style="max-width:var(--wrap);margin:0 auto;padding:84px clamp(20px,5vw,64px) 0">
   <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:34px" data-reveal>
@@ -501,6 +516,19 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
   </div>
 </section>
 
+<!-- ===== LATEST PHOTOS (from assets/media.json) ===== -->
+<section style="max-width:var(--wrap);margin:0 auto;padding:84px clamp(20px,5vw,64px) 0">
+  <div class="mx-head" data-reveal>
+    <div>
+      <span class="mx-eyebrow">Gallery</span>
+      <h2 class="mx-title">Moments at ANSTA.</h2>
+    </div>
+    <a class="mx-link" href="gallery">View full gallery →</a>
+  </div>
+  <p class="mx-albumtag" data-media-albumtag data-reveal></p>
+  <div class="mx-mosaic" data-media="latest" data-limit="8" data-reveal></div>
+</section>
+
 <section style="max-width:var(--wrap);margin:0 auto;padding:84px clamp(20px,5vw,64px) 0">
   <div style="display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px)">
     <div data-reveal="left">
@@ -543,6 +571,7 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
         <a href="./" style="color:#fff;text-decoration:none">Home</a>
         <a href="about" style="color:#fff;text-decoration:none">About &amp; Founder</a>
         <a href="courses" style="color:#fff;text-decoration:none">Courses</a>
+        <a href="gallery" style="color:#fff;text-decoration:none">Gallery</a>
         <a href="contact" style="color:#fff;text-decoration:none">Contact &amp; Apply</a>
       </div>
     </div>
@@ -560,5 +589,6 @@ a.btn-secondary,a.btn-secondary:hover,a.btn-secondary:focus{color:var(--color-te
 </footer>
 
 <script src="site.js?v=5"></script>
+<script src="media.js?v=1"></script>
 </body>
 </html>
