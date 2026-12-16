@@ -80,12 +80,28 @@
     });
   }
 
+  function renderFeatured(box, f) {
+    box.innerHTML = '';
+    if (!f || !f.photos || !f.photos.length) { var sec = box.closest('section'); if (sec) sec.hidden = true; return; }
+    var head = el('<div class="mx-head"><div><span class="mx-eyebrow">Featured</span><h2 class="mx-title mx-feat-title">' + esc(f.title) + '</h2>' +
+      (f.subtitle ? '<p class="mx-sub">' + esc(f.subtitle) + '</p>' : '') + '</div>' +
+      (f.download ? '<a class="btn btn-primary lift mx-dl" href="' + esc(f.download) + '" download>' + esc(f.download_label || 'Download') + '</a>' : '') + '</div>');
+    var grid = el('<div class="mx-feat"></div>');
+    f.photos.forEach(function (p, i) {
+      var b = el('<button type="button" class="mx-ph mx-page" aria-label="Open full screen: ' + esc(p.alt) + '"><img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" width="' + (p.w || 760) + '" height="' + (p.h || 1024) + '"></button>');
+      b.addEventListener('click', function () { open(f.photos, i, b); });
+      grid.appendChild(b);
+    });
+    box.appendChild(head); box.appendChild(grid);
+  }
+
   fetch('assets/media.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     targets.forEach(function (box) {
       var kind = box.getAttribute('data-media'), limit = parseInt(box.getAttribute('data-limit') || '0', 10);
       if (kind === 'videos') renderVideos(box, d.videos || [], limit);
       else if (kind === 'latest') renderLatest(box, d.albums || [], limit || 7);
       else if (kind === 'albums') renderAlbums(box, d.albums || []);
+      else if (kind === 'featured') renderFeatured(box, d.featured);
     });
   }).catch(function () { targets.forEach(function (box) { box.innerHTML = '<p class="mx-empty">Photos and videos could not be loaded right now.</p>'; }); });
 })();

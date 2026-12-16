@@ -58,3 +58,13 @@
 .mx-lb .mx-count{position:absolute;top:28px;left:24px;color:rgba(255,255,255,.7);font-size:13px;letter-spacing:.08em}
 @media(max-width:600px){.mx-lb{padding:64px 12px}.mx-lb .mx-prev,.mx-lb .mx-next{top:auto;bottom:14px;margin:0}.mx-lb .mx-prev{left:calc(50% - 60px)}.mx-lb .mx-next{right:calc(50% - 60px)}}
 @media(prefers-reduced-motion:reduce){.mx-ph img,.mx-vplay .mx-pbtn{transition:none}}
+
+/* featured brochure (top of the Gallery page) */
+.mx-feat-title{font-size:clamp(30px,4vw,48px);line-height:1.05;max-width:22ch}
+.mx-dl{text-decoration:none;white-space:nowrap}
+.mx-feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:700px){.mx-feat{grid-template-columns:1fr}}
+.mx-feat .mx-page{aspect-ratio:auto;background:#fff;border:2px solid var(--color-divider);box-shadow:0 10px 30px rgba(15,44,68,.10)}
+.mx-feat .mx-page img{height:auto;object-fit:contain}
+.mx-feat .mx-page:hover img,.mx-feat .mx-page:focus-visible img{transform:none}
+.mx-feat .mx-page:hover{border-color:var(--teal)}

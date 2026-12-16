@@ -1,4 +1,26 @@
 {
+  "featured": {
+    "title": "Comprehensive Clinical Skills Training Program",
+    "subtitle": "12 hands-on clinical skill modules. Tap a page to view it full screen.",
+    "download": "assets/brochures/ANSTA-Clinical-Skills-Training-Brochure.jpg",
+    "download_label": "Download brochure",
+    "photos": [
+      {
+        "src": "assets/brochures/clinical-skills-front.jpg",
+        "thumb": "assets/brochures/clinical-skills-front.jpg",
+        "w": 757,
+        "h": 1024,
+        "alt": "ANSTA Comprehensive Clinical Skills Training Program brochure, front page: program overview and key highlights"
+      },
+      {
+        "src": "assets/brochures/clinical-skills-back.jpg",
+        "thumb": "assets/brochures/clinical-skills-back.jpg",
+        "w": 766,
+        "h": 1024,
+        "alt": "ANSTA Clinical Skills Training brochure, back page: details of the 12 modules, who can enrol and contact details"
+      }
+    ]
+  },
   "videos": [
     {
       "src": "assets/videos/student-review-1.mp4",

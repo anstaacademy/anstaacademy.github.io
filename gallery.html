@@ -36,7 +36,7 @@ a.btn-primary,a.btn-primary:hover,a.btn-primary:focus{color:var(--color-bg)}
 .lift:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
 .btn-ghost.lift:hover{background:rgba(255,255,255,.12)}
 </style>
-<link rel="stylesheet" href="media.css?v=1">
+<link rel="stylesheet" href="media.css?v=2">
 </head>
 <body>
 <div style="position:fixed;top:0;left:0;height:3px;background:var(--teal);width:var(--scrollp,0%);z-index:60"></div>
@@ -54,7 +54,12 @@ a.btn-primary,a.btn-primary:hover,a.btn-primary:focus{color:var(--color-bg)}
 </nav>
 
 
-<section style="max-width:var(--wrap);margin:0 auto;padding:64px clamp(20px,5vw,64px) 0">
+<!-- ===== FEATURED BROCHURE (from assets/media.json "featured") ===== -->
+<section id="featured" style="max-width:var(--wrap);margin:0 auto;padding:56px clamp(20px,5vw,64px) 0;scroll-margin-top:80px">
+  <div data-media="featured"></div>
+</section>
+
+<section style="max-width:var(--wrap);margin:0 auto;padding:72px clamp(20px,5vw,64px) 0">
   <span style="display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600;margin-bottom:22px" data-reveal><span style="width:10px;height:10px;background:var(--gold);display:inline-block"></span>Gallery</span>
   <h1 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(38px,5.4vw,64px);line-height:1.03;letter-spacing:-.025em;margin:0 0 26px;margin-left:-.04em;max-width:18ch;color:var(--navy)" data-reveal>Life at <span style="color:var(--color-accent)">ANSTA.</span></h1>
   <p style="font-size:clamp(16px,1.5vw,18px);line-height:1.62;max-width:64ch;color:color-mix(in srgb,var(--navy) 82%,transparent);margin:0 0 44px" data-reveal>Classes, skill-lab practice and the students who make them, with new photos and videos added every month.</p>
@@ -114,6 +119,6 @@ a.btn-primary,a.btn-primary:hover,a.btn-primary:focus{color:var(--color-bg)}
   <div style="border-top:1px solid rgba(255,255,255,.15)"><div style="max-width:var(--wrap);margin:0 auto;padding:20px clamp(20px,5vw,64px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:rgba(255,255,255,.55)"><span>© 2026 ANSTA. All Rights Reserved.</span><span>Learn · Practice · Excel · Serve</span></div></div>
 </footer>
 <script src="site.js?v=5"></script>
-<script src="media.js?v=1"></script>
+<script src="media.js?v=2"></script>
 </body>
 </html>
